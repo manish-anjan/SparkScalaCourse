@@ -1,0 +1,5 @@
+[warn] scala-library-2.12.20-sources.jar no longer exists at C:\Users\Frank\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\2.12.20\scala-library-2.12.20-sources.jar
+[debug] "not up to date. inChanged = false, force = false
+[debug] Updating ProjectRef(uri("file:/E:/Udemy/Apache%20Spark%20with%20Scala%20-%20Hands%20On%20with%20Big%20Data!/SparkScalaCourse/"), "sparkscalacourse")...
+[debug] Done updating ProjectRef(uri("file:/E:/Udemy/Apache%20Spark%20with%20Scala%20-%20Hands%20On%20with%20Big%20Data!/SparkScalaCourse/"), "sparkscalacourse")
+[warn] There may be incompatibilities among your library dependencies; run 'evicted' to see detailed eviction warnings.
